@@ -291,4 +291,19 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(!d
 </script><script>
 (()=>{const f=document.getElementById('finale'),c=document.getElementById('fx'),home=c.nextSibling;
 new MutationObserver(()=>{const on=f.classList.contains('show');if(on&&c.parentNode!==f)f.prepend(c);else if(!on&&c.parentNode===f)document.body.insertBefore(c,home)}).observe(f,{attributes:true,attributeFilter:['class']})})();
-</script></body></html>
+</script><script>(()=>{const go=()=>{if(location.hash==='#finale')showFinale()};addEventListener('hashchange',go);go()})();</script><style>
+.finale{overflow-x:hidden;overflow-y:auto;align-items:flex-start}
+.finale .finale-card{margin:auto;flex-shrink:0}
+@media(min-width:700px) and (max-height:1100px){
+.finale:before,.finale:after{display:none}
+.finale .finale-card{padding:2vh 32px;width:min(100%,680px)}
+.finale .finale-photo-wrap{width:11vh;height:11vh;margin:0 auto .8vh}
+.finale .finale-spark{margin:.4vh 0;font-size:2.4vh}
+.finale h2{font-size:6vh;margin:.4vh 0}
+.finale .finale-year{font-size:11vh}
+.finale .finale-message{font-size:max(13px,1.9vh);margin:1vh auto;line-height:1.5}
+.finale .finale-divider{margin:1.2vh auto}
+.finale .finale-name{font-size:3vh;margin-top:.4vh}
+.finale .finale-close,.finale .parchi{margin:1.2vh 4px 0;padding:1.1vh 20px}
+}
+</style></body></html>
